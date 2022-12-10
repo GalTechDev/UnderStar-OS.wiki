@@ -1,4 +1,3 @@
-# Set-up
 ## 1) Make your project folder.
 
 ![image](https://user-images.githubusercontent.com/81401725/206836202-d21ed807-57b9-47ea-8156-9e10fbdf8548.png)
