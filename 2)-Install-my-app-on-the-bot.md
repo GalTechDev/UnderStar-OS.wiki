@@ -2,8 +2,9 @@ They have 2 way to set up your app on your bot.
 ## Way 1 : Download from web
 
 This is the best way for the GitHub user with a public repository or direct access to a .zip file containing your project.
+>1. Run `/config` command, go to `application`, click `add link` button, set the name and the link.
 
->1. Start the bot and run the command `/apt-add_product` with the name of the application and the link to download.
+>1. ~~Start the bot and run the command `/apt-add_product` with the name of the application and the link to download.~~
 
 >2. Run `/config` command, go to `application`, choose your app, click `download` and `install`
 
@@ -34,7 +35,10 @@ You should have something like this :
 
 Then :
 
->1. Start the bot and run /apt-install command with the name of the app.
+>1. Run `/config` command, go to `application`, choose your app, click `install`
+
+>1. ~~Start the bot and run /apt-install command with the name of the app.~~
+
 >2. After the bot restart run you should have acces to your app.
 
 
