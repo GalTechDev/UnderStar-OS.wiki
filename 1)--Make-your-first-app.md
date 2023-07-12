@@ -2,9 +2,6 @@
 
 > **Warning** ! Unlike this example, the name of your folder is important and must not contain: spaces or special characters
 ## 2) Create a `__init__.py` file.
-
-> Note : Im using VS Code
-
 ## 3) import and setup.
 
 Write in your new file this code:
