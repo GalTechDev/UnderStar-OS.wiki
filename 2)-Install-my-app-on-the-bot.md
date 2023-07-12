@@ -13,7 +13,6 @@ This is the best way for the GitHub user with a public repository or direct acce
 ## Way 2 : Manual install
 
 ### Add the app in `app` folder
-![image](https://user-images.githubusercontent.com/81401725/206838823-7173f8f2-5a5a-4983-8651-d76541cb4d2d.png)
 
 ### (Optionnal) Create a new folder in `save/app` folder with the same name of your app folder.
 
