@@ -1,6 +1,6 @@
 ## 1) Make your project folder.
 
-> **Warning** ! Unlike this example, the name of your folder is important and must not contain: spaces or special characters
+> **Warning** ! The name of your folder is important and must not contain: spaces or special characters
 ## 2) Create a `__init__.py` file.
 ## 3) import and setup.
 
