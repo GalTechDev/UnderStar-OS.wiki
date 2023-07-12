@@ -12,9 +12,9 @@ This is the best way for the GitHub user with a public repository or direct acce
 
 ## Way 2 : Manual install
 
-### Add the app in `app` folder
+>1. Add the app in `app` folder
 
-### (Optionnal) Create a new folder in `save/app` folder with the same name of your app folder.
+>2. (Optionnal) Create a new folder in `save/app` folder with the same name of your app folder.
 
 If you have additionnal file you can add them in the folder.
 
