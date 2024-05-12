@@ -6,6 +6,8 @@
 
 Write in your new file this code:
 
+```py
     from understar import lib
 
     Lib = lib.App()
+```
