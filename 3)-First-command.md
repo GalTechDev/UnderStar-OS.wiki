@@ -5,7 +5,7 @@ But you must chose wich command you want to create : text command or slash comma
 
 ## Adding command
 ```py
-    @Lib.app.command(name="command name", help="command help", aliases=[])
+    @Lib.app.command(name="command name", help_text="command help", aliases=[])
     async def my_command(ctx:discord_commands.Context):
         #your code
         pass
