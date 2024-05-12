@@ -2,6 +2,7 @@ You now have your app ready for the first command.
 
 But you must chose wich command you want to create : text command or slash command (app_command) ?
 
+```py
 ## Adding command
     @Lib.app.command(name="command name", help="command help", aliases=[])
     async def my_command(ctx:discord_commands.Context):
@@ -15,3 +16,4 @@ But you must chose wich command you want to create : text command or slash comma
     async def my_command(ctx:discord.Interaction):
         #your code
         pass
+```
