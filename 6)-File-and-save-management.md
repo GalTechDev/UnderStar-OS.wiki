@@ -13,6 +13,15 @@ Your file is save in a directory specific to your app, you dont have to worry ab
 
 `save_path` if optional, if file existe and `over_write` set to false, a `FileExistsError` Exception will be raise
 
+
+## Remove a file
+```py
+    def save_file():
+        Lib.save.remove_file(name="filename.txt", save_path="subfoldername")
+
+```
+
+
 ## Write in a file
 ```py
     def write_file(msg):
