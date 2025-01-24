@@ -104,7 +104,7 @@ Your file is save in a directory specific to your app, you dont have to worry ab
 
 The file manager will only work after the on_ready event.
 
-This mean that you can’t use a Lib.save methode directly in the main of your app, instead use the `on_ready` event :
+This mean that you can’t use a Lib.save method directly in the main of your app, instead use the `on_ready` event :
 
 ```py
    @Lib.event.event()
